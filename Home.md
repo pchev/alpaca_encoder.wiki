@@ -7,6 +7,8 @@ The [Alpaca server](https://ascom-standards.org/Developer/Alpaca.htm) is embedde
 The Alpaca Encoder driver itself can run on Windows, Linux (intel or arm) and macOS.<br/> 
 Because of the networking capability of the Alpaca protocol you can use different operating system for the driver and client. For example run the driver on Linux in a Raspberry Pi and connect from an application on Windows.
 
+## Using the driver
+
 Please refer to the encoder controller manufacturer information to connect the encoder controller to the computer.<br/>
 Then start the program alpaca_encoder. The following window is displayed :
 
