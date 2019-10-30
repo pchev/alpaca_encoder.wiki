@@ -107,11 +107,11 @@ Intelliscope  procedure is :
    * Interval Timeout 1000mS
 1. Set up encoder configuration
    * Type Intelliscope
-   * Steps for Alpha  9216
-   * Steps for Delta  9216
-   * Read Interval    1000 ( other values may work too )
-   * Mount Type       Alt-Az
-   * Encoder Init  Angle 90
+   * Steps for Alpha : 9216
+   * Steps for Delta : 9216
+   * Read Interval : 1000 ( other values may work too )
+   * Mount Type : Alt-Az
+   * Encoder Init  Angle : 90 
 1. Turn on Intelliscope, and press enter at least once.
    * Note 1: You can go through the alignment procedure for the Intelliscope or not, the alignment of this driver is independent of the Intelliscope.
    * Note 2: You must press a key on the Intelliscope once in every 15 mins or it will go to sleep, and you will have to realign! 
