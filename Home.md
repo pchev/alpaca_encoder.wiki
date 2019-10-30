@@ -82,6 +82,9 @@ You can imagine the same if the stop is 15 degrees after the zenith but in this 
 
 You need to set the observatory coordinates. This can also be send by the planetarium using the Alpaca interface.
 
+If the program is running unattended on another computer (a RPi without screen) it can be difficult to access the "Init" button to start the alignment.<br/> 
+To help with this use you can check the option "Allow unattended initialization". In this case the 0 or 90 initialization is done when you connect from the remote client application. So be sure to place the telescope in the correct initialization position before to connect. When this option is checked it also make the interface to really disconnect from the hardware when you disconnect from the application. If you use the ASCOM Remote Client you must be sure the Connect/Disconnect option is set to Manage Remotely.
+
 In the case of problem with the controller interface you can trace the protocol to a file by checking "Record protocol to a trace file".
 
 ## Communication port configuration
