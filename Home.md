@@ -1,17 +1,19 @@
 # Alpaca Encoder telescope driver
 
-This driver can be used with encoder box using the Tangent protocol like the Ouranos , AAM or NGC-MAX box.<br/>
-It use a floating two stars alignment method based on the article by Toshimi Taki in February 1989 S&T.
+This driver can be used with encoder controller using the Tangent protocol like the Ouranos , AAM or NGC-MAX box.<br/>
+It use a floating two stars alignment method based on the article by [Toshimi Taki](http://www.takitoshimi.shop/) in [February 1989 S&T](https://archive.org/details/Sky_and_Telescope_1989-02-pdf/page/n85).
 
-The Alpaca server is embedded in this driver, allowing to connect client application such planetarium using the ASCOM Remote Client, or by using the internal Alpaca client feature of the application.
+The [Alpaca server](https://ascom-standards.org/Developer/Alpaca.htm) is embedded in this driver, allowing to connect any client application such planetarium using the ASCOM Remote Client on Windows, or by using the internal Alpaca client feature of the application like [HNSKY](https://www.hnsky.org/software.htm) or [Cartes du Ciel](https://www.ap-i.net/skychart/start) on Windows, Linux or macOS.<br/>
+The Alpaca Encoder driver itself can run on Windows, Linux (intel or arm) and macOS.<br/> 
+Because of the networking capability of the Alpaca protocol you can use different operating system for the driver and client. For example run the driver on Linux in a Raspberry Pi and connect from an application on Windows.
 
-Please refer to the manufacturer information to connect the encoder controller to the computer.<br/>
+Please refer to the encoder controller manufacturer information to connect the encoder controller to the computer.<br/>
 Then start the program alpaca_encoder. The following window is displayed :
 
 ![main screen](https://raw.githubusercontent.com/wiki/pchev/alpaca_encoder/encoder1.png)
 
 
-For the first time use you need to provide some configuration information.
+The first time start the program you need to provide some [configuration information](#config).
 
 Click the "Connect button", the light must change to green and the encoder count are displayed at the top of the screen.
 
@@ -53,6 +55,7 @@ Sometime the position show on the chart is not the one you observe in the telesc
 * Missing encoder count by the controller box, this may occur if you move the mount too rapidly or if the battery is low.
 * Misidentification of a reference star.
 
+<a name="config"/>
 
 ## Interface configuration
 
