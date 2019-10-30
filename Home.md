@@ -15,7 +15,7 @@ Then start the program alpaca_encoder. The following window is displayed :
 ![main screen](https://raw.githubusercontent.com/wiki/pchev/alpaca_encoder/encoder1.png)
 
 
-The first time start the program you need to provide some [configuration information](#config).
+The first time the program is started you need to provide some [configuration information](#config).
 
 After the configuration is complete, click the "Connect button", the light must change to green and the encoder count are displayed at the top of the screen.
 
