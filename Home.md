@@ -74,6 +74,7 @@ Check the mount type (equatorial or Alt-Az) you use and if you prefer to do the 
 <a name="Z3">
 
 The mount fabrication error angle Z1, Z2, Z3 in degree are the one defined in Taki article :
+
 * Z1 is the amount by which the elevation axis is offset from the perpendicular to the horizontal axis.
 * Z2 is the pointing error of the telescope optical axis in the same plane.
 * Z3 can be considered a correction to the zero setting of the elevation circle.
@@ -131,6 +132,7 @@ This configure the internal Alpaca server that manage the communication with the
 Set the IP address and port the server will listen on. It is best to set the port higher than 10000 to prevent any system restriction on lower values.
 
 You can use the IP of the network interface the client computer is connected on, or one of the following special IP address:
+
 * 0.0.0.0 : Make the server to listen on all the available network interface.
 * 127.0.0.1 : Listen only on the internal loop-back interface, no other computer can connect to the server.
 
