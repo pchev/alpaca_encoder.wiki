@@ -7,3 +7,5 @@ The Alpaca server is embedded in this driver, allowing to connect client applica
 
 Please refer to the manufacturer information to connect the encoder controler to the computer.
 Then start the program alpaca_encoder. The following window is displayed :
+
+![main screen](https://raw.githubusercontent.com/wiki/pchev/alpaca_encoder/encoder1.png)
