@@ -1,6 +1,6 @@
 # Alpaca Encoder telescope driver
 
-This driver can be used with encoder controller using the Tangent protocol like the Ouranos , AAM or NGC-MAX box.<br/>
+This driver can be use with encoder controller using the Tangent protocol like the Ouranos , AAM or NGC-MAX box.<br/>
 It use a floating two stars alignment method based on the article by [Toshimi Taki](http://www.takitoshimi.shop/) in [February 1989 S&T](https://archive.org/details/Sky_and_Telescope_1989-02-pdf/page/n85).
 
 The [Alpaca server](https://ascom-standards.org/Developer/Alpaca.htm) is embedded in this driver, allowing to connect any client application such planetarium using the ASCOM Remote Client on Windows, or by using the internal Alpaca client feature of the application like [HNSKY](https://www.hnsky.org/software.htm) or [Cartes du Ciel](https://www.ap-i.net/skychart/start) on Windows, Linux or macOS.<br/>
