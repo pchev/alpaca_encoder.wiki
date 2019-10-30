@@ -15,12 +15,12 @@ Then start the program alpaca_encoder. The following window is displayed :
 
 The first time start the program you need to provide some [configuration information](#config).
 
-Click the "Connect button", the light must change to green and the encoder count are displayed at the top of the screen.
+After the configuration is complete, click the "Connect button", the light must change to green and the encoder count are displayed at the top of the screen.
 
 Perform the following alignment procedure :
 
 * If you select 90 degree initialization :
-  * point the telescope vertically for an altaz mount or parallel to the polar axis for an equatorial mount. It is important to understand that you must not point to the real zenith or pole but to the direction of your mount axis. Use of a fixed graduated circle or a stop piece can be of great help, see also the discussion about the Z3 parameter below.
+  * point the telescope vertically for an altaz mount or parallel to the polar axis for an equatorial mount. It is important to understand that you must not point to the real zenith or pole but to the direction of your mount axis. Use of a fixed graduated circle or a stop piece can be of great help, see also the discussion about the [Z3](#Z3) parameter below.
   * Click the "Init 90°" button.
 * If you select 0 degree initialization :
   * point the telescope horizontally for an altaz mount or perpendicular to the polar axis for an equatorial mount. The above note also apply in this case.
@@ -37,7 +37,7 @@ The couple of star used for the part of the sky the telescope is actually pointe
 The Clear button delete all the stars in the initialization list and return the interface in uninitialized mode.<br/>
 A mouse right click in the list allow to delete only one star from the list.
 
-If you send a new Sync at the same position, the new coordinates replace the previous point.
+If you send a new Sync at the same encoder position, the new coordinates replace the previous point.
 
 If your encoder controller return status information this can be indicated just below the coordinates.
 
@@ -47,7 +47,7 @@ Sometime the position show on the chart is not the one you observe in the telesc
 
 * Configuration error :
   * Encoder steps number is incorrectly set. You can get this error principally if you gear the encoder. To find the real value, use a full mount rotation with a fixed remote reference to count the exact number.
-  * Mount fabrication error is not set.
+  * Mount fabrication error is large and not set.
   * Mismatch between azimuthal and equatorial mount.
 * The precision for a two stars alignment is dependent of a precise first direction initialization (init at 0 or 90 degree). You can use the Z3 parameter to correct a systematic error. There is however no need for a precise polar alignment or mount leveling.
 * Unadapted reference stars, the first two alignment stars must have enough difference along the two axis and be far enough in the sky.
@@ -65,9 +65,11 @@ Select the encoder type you use, if your model is not listed consult your docume
 
 Set the encoder count for a full rotation for both axis.
 
-The read interval is the amount of time that elapse between two position query to the interface box. Use a smaller value for a smoother cursor movement if your controller box accept higher traffic. Use a bigger value to use less computer resource or if your interface box as a limited output rate.
+The read interval is the amount of time that elapse between two position query to the interface box. Use a smaller value for a smoother cursor movement if your controller box accept higher traffic. Use a higher value to use less computer resource or if your interface box as a limited output rate.
 
 Check the mount type (equatorial or Alt-Az) you use and if you prefer to do the first initialization vertically (90°) or horizontally (0°).
+
+<a name="Z3">
 
 The mount fabrication error angle Z1, Z2, Z3 in degree are the one defined in Taki article :
 * Z1 is the amount by which the elevation axis is offset from the perpendicular to the horizontal axis.
@@ -86,7 +88,7 @@ In the case of problem with the controller interface you can trace the protocol 
 
 ![port config](https://raw.githubusercontent.com/wiki/pchev/alpaca_encoder/encoder3.png)
 
-Select the serial port (COM, tty, or other) where the telescope is connected.
+Select the serial port (COM, tty, or other) where the encoder controller is connected.
 
 Set the  other options (speed, data, parity and stop) according to the manufacturer instructions.
 
@@ -94,7 +96,7 @@ Change the timeout values only if you encounter communication problem and after 
 
 Click the Save Setting button to keep your configuration for the next run.
 
-### Intelliscope support
+### Specific Intelliscope instruction
 
 Orion Intelliscope support was added by Gary Carpenter<br>
 Intelliscope  procedure is :
@@ -105,14 +107,14 @@ Intelliscope  procedure is :
    * Interval Timeout 1000mS
 1. Set up encoder configuration
    * Type Intelliscope
-   * Steps for Alpha          9216
-   * Steps for Delta           9216
-   * Read Interval              1000 ( other values may work too )
-   * Mount Type                Alt-Az
-   *Encoder Init  Angle        90
+   * Steps for Alpha  9216
+   * Steps for Delta  9216
+   * Read Interval    1000 ( other values may work too )
+   * Mount Type       Alt-Az
+   * Encoder Init  Angle 90
 1. Turn on Intelliscope, and press enter at least once.
-   * Note 1: You can go through the alignment procedure for the Intelliscope or not, the alignment of this driver is independent of the Intelliscope)
-   * Note 2: You must press a key on the Intelliscope once in every 15 mins or it will goto sleep, and you will have to realign! )
+   * Note 1: You can go through the alignment procedure for the Intelliscope or not, the alignment of this driver is independent of the Intelliscope.
+   * Note 2: You must press a key on the Intelliscope once in every 15 mins or it will go to sleep, and you will have to realign! 
 1. Press connect and follow the normal vertical initialization and two star alignment.
 
 ## Alpaca interface configuration
@@ -127,9 +129,9 @@ You can use the IP of the network interface the client computer is connected on,
 * 0.0.0.0 : Make the server to listen on all the available network interface.
 * 127.0.0.1 : Listen only on the internal loop-back interface, no other computer can connect to the server.
 
-You need to restart the program to apply this change because the server is only restarted with the program.
+You need to restart the program to apply the change because the server is only restarted with the program.
 
 Below you see the server status, it show the port actually in use. Beware this can be different than the configured port if it cannot be used, in this case the reason is show in the log.
 
-Error message are always logged. You can check "Show trace" to see the detail of the communication by the Alpaca server. 
+Error message are always logged. You can check "Show trace" to see the detail of the communication between the Alpaca client and server. 
 
