@@ -156,7 +156,7 @@ Do the encoder initialization as described above, then click the Connect button 
 
 ## ASCOM configuration
 
-To connect a Windows ASCOM application you need to install the ASCOM platform version 6.5 or later.
+To connect a Windows ASCOM application you need to install the [ASCOM platform](https://ascom-standards.org/) version 6.5 or later.
 
 In the ASCOM chooser open the menu Alpaca/Create Alpaca driver. Accept to run this function as administrator.
 ![cdc telescope](https://raw.githubusercontent.com/wiki/pchev/alpaca_encoder/ascom1.png)
@@ -167,8 +167,10 @@ Give a name for this driver so you can easily recognize it. Click OK.
 Click the Properties button to set the driver parameters.
 ![cdc telescope](https://raw.githubusercontent.com/wiki/pchev/alpaca_encoder/ascom3.png)
 
-Set the IP address and port the same as in the driver configuration. 
+Set the IP address and port the same as in the driver configuration. At the moment Discovery and IP6 is not supported. 
 ![cdc telescope](https://raw.githubusercontent.com/wiki/pchev/alpaca_encoder/ascom4.png)
+
+Before to connect from the ASCOM application do the encoder initialization as described above, then from the application and sync at least two stars to have the telescope coordinates available to the application.
 
 
 
