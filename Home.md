@@ -144,6 +144,8 @@ Error message are always logged. You can check "Show trace" to see the detail of
 
 ## Cartes du Ciel configuration
 
+Cartes du Ciel include a direct Alplaca connection you can use from Windows, Mac or Linux.
+
 In Cartes du Ciel open the menu Setup/General/Telescope, select the ASCOM interface.
 
 Then open the menu Telescope/Connect telescope, select the Alpaca tab, and fill the information to connect to the driver.
@@ -151,4 +153,23 @@ Then open the menu Telescope/Connect telescope, select the Alpaca tab, and fill 
 ![cdc telescope](https://raw.githubusercontent.com/wiki/pchev/alpaca_encoder/cdc_encoder.png)
 
 Do the encoder initialization as described above, then click the Connect button in the CdC interface. Sync at least two stars to see the telescope cursor moving on the chart.
+
+## ASCOM configuration
+
+To connect a Windows ASCOM application you need to install the ASCOM platform version 6.5 or later.
+
+In the ASCOM chooser open the menu Alpaca/Create Alpaca driver. Accept to run this function as administrator.
+![cdc telescope](https://raw.githubusercontent.com/wiki/pchev/alpaca_encoder/ascom1.png)
+
+Give a name for this driver so you can easily recognize it. Click OK.
+![cdc telescope](https://raw.githubusercontent.com/wiki/pchev/alpaca_encoder/ascom2.png)
+
+Click the Properties button to set the driver parameters.
+![cdc telescope](https://raw.githubusercontent.com/wiki/pchev/alpaca_encoder/ascom3.png)
+
+Set the IP address and port the same as in the driver configuration. 
+![cdc telescope](https://raw.githubusercontent.com/wiki/pchev/alpaca_encoder/ascom4.png)
+
+
+
 
