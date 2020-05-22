@@ -144,9 +144,9 @@ Error message are always logged. You can check "Show trace" to see the detail of
 
 ## Cartes du Ciel configuration
 
-In Cartes du Ciel Setup/General/Telescope select the ASCOM interface.
+In Cartes du Ciel open the menu Setup/General/Telescope, select the ASCOM interface.
 
-Then open the menu Telescope / Connect telescope, select the Alpaca tab, and fill the information to connect to the driver.
+Then open the menu Telescope/Connect telescope, select the Alpaca tab, and fill the information to connect to the driver.
 
 ![cdc telescope](https://raw.githubusercontent.com/wiki/pchev/alpaca_encoder/cdc_encoder.png)
 
