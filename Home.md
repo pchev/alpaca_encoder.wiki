@@ -142,3 +142,13 @@ Below you see the server status, it show the port actually in use. Beware this c
 
 Error message are always logged. You can check "Show trace" to see the detail of the communication between the Alpaca client and server. 
 
+## Cartes du Ciel configuration
+
+In Cartes du Ciel Setup/General/Telescope select the ASCOM interface.
+
+Then open the menu Telescope / Connect telescope, select the Alpaca tab, and fill the information to connect to the driver.
+
+![cdc telescope](https://raw.githubusercontent.com/wiki/pchev/alpaca_encoder/cdc_encoder.png)
+
+Do the encoder initialization as described above, then click the Connect button in the CdC interface. Sync at least two stars to see the telescope cursor moving on the chart.
+
